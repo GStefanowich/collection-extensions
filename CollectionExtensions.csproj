@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>false</ImplicitUsings>
+        <RootNamespace>TheElm.Collections</RootNamespace>
+        
+        <AssemblyName>TheElm.Collections</AssemblyName>
+        <OutputType>Library</OutputType>
+        
+        <!-- NuGet -->
+        <PackageId>TheElm.Collections</PackageId>
+        <Version>1.0.0</Version>
+        
+        <PublishRelease>true</PublishRelease>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        
+        <!-- Package Information -->
+        <ProductName>TheElm.Collections</ProductName>
+        <Authors>Greg Stefanowich</Authors>
+        <Description>A Collections Extension library</Description>
+        
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageProjectUrl>https://github.com/GStefanowich/collection-extensions</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/GStefanowich/collection-extensions</RepositoryUrl>
+        <PackageTags>collections</PackageTags>
+        <NeutralLanguage>en</NeutralLanguage>
+        <LangVersion>14</LangVersion>
+    </PropertyGroup>
+    <ItemGroup>
+        <None Include="README.md" Pack="true" PackagePath=""/>
+    </ItemGroup>
+</Project>
